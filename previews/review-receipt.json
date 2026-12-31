@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 178944,
-    "path": "\\\\?\\C:\\github\\eco-intent\\perameles-nasuta\\dist\\perameles-nasuta.10d",
+    "path": "\\/?/<workspace>/eco-intent/perameles-nasuta/dist/perameles-nasuta.10d",
     "sha256": "44abb19e954a9790033c470b26649a420456978a7e4aae155bc15ee702dc1775"
   },
   "textures": {
