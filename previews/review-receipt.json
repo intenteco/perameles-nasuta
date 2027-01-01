@@ -19,7 +19,7 @@
       0.11356999725103378,
       0.016224995255470276
     ],
-    "colors": "canonical-SurfaceReading",
+    "colors": "absent-renderer-default",
     "field_representation": "QuantizedMesh",
     "holo_segment_count": 20,
     "lighting": {
@@ -50,8 +50,8 @@
     "screen_space_ao_samples": 12,
     "screen_space_ao_strength": 0.75,
     "shadows_available": true,
-    "tangents": "absent-renderer-derived",
-    "texture_coordinates": "absent",
+    "tangents": "authored",
+    "texture_coordinates": "authored-UV01",
     "triangle_count": 11312,
     "vertex_count": 5732,
     "vertical_tan_half_fov": 0.4142135679721832
@@ -60,16 +60,19 @@
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 178944,
-    "path": "\\/?/<workspace>/eco-intent/perameles-nasuta/dist/perameles-nasuta.10d",
-    "sha256": "44abb19e954a9790033c470b26649a420456978a7e4aae155bc15ee702dc1775"
+    "bytes": 1727488,
+    "path": "\\\\?\\C:\\synth-output\\scratch\\ecointent_stage\\perameles-nasuta\\subd\\export\\perameles-nasuta-pbr.10d",
+    "sha256": "17adba160fc59bf3b985c8d4a00fddba6c17e2b5ac6c09ac6fd82069a631e900"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "auto_discovered": false,
+    "requested": 0,
+    "resident": 0,
+    "status": "no external MAT4 textures referenced"
   },
   "views": [
     {
-      "bytes": 137186,
+      "bytes": 4797285,
       "camera_distance_applied": 0.9253015518188477,
       "camera_distance_requested": 0.9253015518188477,
       "camera_pitch": 0.2800000011920929,
@@ -81,11 +84,11 @@
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
       "height": 2048,
-      "sha256": "297bec2c63a8b934ae2203b48ec54c52cbab160570246d4a61a726b21749563c",
+      "sha256": "46fdefcf80ad312d64e35af0b34f34dfdc3953b96644293cf67143b698b925aa",
       "width": 2048
     },
     {
-      "bytes": 154476,
+      "bytes": 4789649,
       "camera_distance_applied": 0.9253015518188477,
       "camera_distance_requested": 0.9253015518188477,
       "camera_pitch": 0.11999999731779099,
@@ -97,11 +100,11 @@
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
       "height": 2048,
-      "sha256": "6549ff31dec48a00d9dbee32305c3e84958af7fc2afbd02b90aec29955ae0539",
+      "sha256": "c357bc836560dcb4b3337cb1853135e40f0c30ce0423548dc814d037967f50cf",
       "width": 2048
     },
     {
-      "bytes": 121255,
+      "bytes": 4750627,
       "camera_distance_applied": 0.9253015518188477,
       "camera_distance_requested": 0.9253015518188477,
       "camera_pitch": 0.11999999731779099,
@@ -113,11 +116,8 @@
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
       "height": 2048,
-      "sha256": "d5fb7ba3833b85a8b642896ac1dbf1465ac3740570f78173c0206ec769a37e52",
+      "sha256": "85667f0eab0698288dbe00cbeed8bb2a464541a8c8261f37d39fcb44d7fa7977",
       "width": 2048
     }
-  ],
-  "work_packet": "TW-22",
-  "slug": "perameles-nasuta",
-  "inspected_by_generator": false
+  ]
 }
