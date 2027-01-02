@@ -42,7 +42,7 @@
         0.40824830532073975
       ]
     },
-    "materials": "canonical-MAT1",
+    "materials": "canonical-MAT5",
     "normals": "absent-renderer-derived",
     "requested_camera_distance": 3.4206159114837646,
     "screen_space_ao_available": true,
@@ -61,20 +61,20 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1293568,
-    "path": "\\\\?\\C:\\Users\\Hp\\AppData\\Local\\Temp\\n10d_perameles-nasuta_xw3394mc\\perameles-nasuta-pbr.10d",
+    "path": "\\\\?\\C:\\github\\eco-intent\\perameles-nasuta\\dist\\perameles-nasuta-pbr.10d",
     "sha256": "376a05e19c182f92fae03ff6015d754336afca5eead70fa7d7ab2ed12eb193f9"
   },
   "textures": {
     "asset_key": "outputs/perameles-nasuta-pbr.10d",
     "auto_discovered": false,
-    "hmc_path": "C:\\Users\\Hp\\AppData\\Local\\Temp\\n10d_perameles-nasuta_xw3394mc\\stage\\perameles-nasuta.hmc",
+    "hmc_path": "C:\\github\\eco-intent\\perameles-nasuta\\dist\\perameles-nasuta.hmc",
     "hmc_sha256": "147f27478f50067ede6e996548d5075baddcd064c7fdcc8050d8dabaff6374a9",
     "requested": 2,
     "resident": 2
   },
   "views": [
     {
-      "bytes": 4836583,
+      "bytes": 699882,
       "camera_distance_applied": 3.4206159114837646,
       "camera_distance_requested": 3.4206159114837646,
       "camera_pitch": 0.2800000011920929,
@@ -85,12 +85,12 @@
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
-      "height": 2048,
-      "sha256": "7909aa799d10a2c3c207b38cc37cc74f176df485a91b8e05236592efc9e640d2",
-      "width": 2048
+      "height": 768,
+      "sha256": "4794267ee223408c57e809a026b909232256ddfa1303123af3e0550750d3b583",
+      "width": 768
     },
     {
-      "bytes": 4881407,
+      "bytes": 709260,
       "camera_distance_applied": 3.4206159114837646,
       "camera_distance_requested": 3.4206159114837646,
       "camera_pitch": 0.11999999731779099,
@@ -101,12 +101,12 @@
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
-      "height": 2048,
-      "sha256": "c31f05e1b3eb333ba57cc28da61c7e33380e940a6c546574719125caa6c80960",
-      "width": 2048
+      "height": 768,
+      "sha256": "bb83088bb8993fa7822298a9db494f3659a5ea99defc6eba90184754e1ceff66",
+      "width": 768
     },
     {
-      "bytes": 4749373,
+      "bytes": 675223,
       "camera_distance_applied": 3.4206159114837646,
       "camera_distance_requested": 3.4206159114837646,
       "camera_pitch": 0.11999999731779099,
@@ -117,9 +117,9 @@
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
-      "height": 2048,
-      "sha256": "a3fbaf5da6ae0832acd6a6fa8b11072b867babf753e93c36c4b30768a4d766d4",
-      "width": 2048
+      "height": 768,
+      "sha256": "fb3ce1e844df4b6e6b7a407750f5b3c539a3104b3ec58ea1cb9a275b26513151",
+      "width": 768
     }
   ]
 }
