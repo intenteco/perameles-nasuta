@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1293568,
-    "path": "\\\\?\\C:\\github\\eco-intent\\perameles-nasuta\\dist\\perameles-nasuta-pbr.10d",
+    "path": "perameles-nasuta/dist/perameles-nasuta-pbr.10d",
     "sha256": "376a05e19c182f92fae03ff6015d754336afca5eead70fa7d7ab2ed12eb193f9"
   },
   "textures": {
     "asset_key": "outputs/perameles-nasuta-pbr.10d",
     "auto_discovered": false,
-    "hmc_path": "C:\\github\\eco-intent\\perameles-nasuta\\dist\\perameles-nasuta.hmc",
+    "hmc_path": "perameles-nasuta/dist/perameles-nasuta.hmc",
     "hmc_sha256": "147f27478f50067ede6e996548d5075baddcd064c7fdcc8050d8dabaff6374a9",
     "requested": 2,
     "resident": 2
